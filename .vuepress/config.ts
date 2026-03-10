@@ -8,7 +8,7 @@ import { navbar, sidebar } from './navigation'
 
 export default {
   lang: 'en-EN',
-  title: 'Docker - workshops',
+  title: 'Docker - workshops, but different!',
   description: 'Technologies of Software Development',
 
   theme: defaultTheme({
